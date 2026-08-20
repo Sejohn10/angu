@@ -1,0 +1,40 @@
+<nav class="navbar">
+
+  <div class="logo">
+    🛍️ EasyGO
+  </div>
+
+  <div class="links">
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+  </div>
+
+  <div class="right-section">
+
+    <input
+      type="text"
+      placeholder="Search products"
+    >
+
+    <div class="cart">
+
+      🛒
+
+      @if (cartCount > 0) {
+
+        <span class="cart-count">
+          {{ cartCount }}
+        </span>
+
+      }
+
+    </div>
+
+    <button>
+      Login
+    </button>
+
+  </div>
+
+</nav>

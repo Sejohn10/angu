@@ -1,12 +1,27 @@
 import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+
+import { Navbar } from './components/navbar/navbar';
+import { ProductList } from './components/product-list/product-list';
 
 @Component({
-  imports: [RouterOutlet],
   selector: 'app-root',
-  styleUrl: './app.css',
+  imports: [
+    Navbar,
+    ProductList
+  ],
   templateUrl: './app.html',
+  styleUrl: './app.css'
 })
 export class App {
-  protected readonly title = signal('my-app');
+
+  cartCount = signal(0);
+
+  onAddToCart() {
+
+    this.cartCount.update(
+      count => count + 1
+    );
+
+  }
+
 }
